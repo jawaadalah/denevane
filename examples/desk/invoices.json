@@ -1,0 +1,1 @@
+[{"amount":1500000,"category":"invoices","client":"PT Sinar","due":"2026-11-20","id":"INV-001","status":"unpaid"},{"amount":750000,"category":"invoices","client":"PT Bulan","due":"2026-12-05","id":"INV-002","status":"unpaid"},{"amount":500000,"category":"invoices","client":"PT Lama","due":"2026-11-10","id":"INV-003","status":"paid"}]
