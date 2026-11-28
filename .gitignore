@@ -1,0 +1,5 @@
+# your real desk is your private data — never commit it
+# (anchored to the repo root so examples/desk/ fixtures still ship)
+/desk/
+__pycache__/
+*.pyc
